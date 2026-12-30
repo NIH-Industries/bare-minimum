@@ -12,15 +12,18 @@ It doesn't search files or contacts, do sums, or have settings. The text is big.
 ## Install
 
 ```sh
-make install
+brew trust nih-industries/tap
+brew install --cask nih-industries/tap/bare-minimum
 open "/Applications/Bare Minimum.app"
 ```
 
+Or build it yourself, which needs Xcode: `make install`.
+
 Its menu bar icon has Open, Start at Login and Quit.
 
-Needs Xcode to build, and no permissions to run. ⌘Space has to be free: turn
-off Spotlight's in System Settings › Keyboard › Keyboard Shortcuts, and quit
-any other launcher that uses it.
+It needs macOS 14 or later and no permissions. ⌘Space has to be free: turn off
+Spotlight's in System Settings › Keyboard › Keyboard Shortcuts, and quit any
+other launcher that uses it.
 
 ## Keys
 
