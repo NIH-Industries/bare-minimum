@@ -75,3 +75,8 @@ func doesNotMatch(query: String, name: String) {
         at: root.appendingPathComponent("Dee.app"), withDestinationURL: root.appendingPathComponent("elsewhere/x/D.app"))
     #expect(Set(Apps.scan([root, root]).map(\.name)) == ["A", "B", "Dee"])
 }
+
+@Test func findsSafari() {
+    let home = FileManager.default.homeDirectoryForCurrentUser
+    #expect(Apps.scan(Apps.folders(home: home)).filter { $0.name == "Safari" }.count == 1)
+}

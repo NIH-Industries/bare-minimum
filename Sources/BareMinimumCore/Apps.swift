@@ -7,6 +7,8 @@ public enum Apps {
             home.appendingPathComponent("Applications"),
             URL(fileURLWithPath: "/System/Applications"),
             URL(fileURLWithPath: "/System/Library/CoreServices/Applications"),
+            // Safari lives here; its link in /Applications is hidden, so the scan skips it.
+            URL(fileURLWithPath: "/System/Cryptexes/App/System/Applications"),
         ]
     }
 
