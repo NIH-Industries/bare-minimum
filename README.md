@@ -51,3 +51,7 @@ each time the launcher opens, so new apps and bookmarks are just there.
 
 Locking uses a private macOS call (`SACLockScreenImmediate`), as there isn't a
 public one.
+
+## Licence
+
+[MIT](LICENSE)
